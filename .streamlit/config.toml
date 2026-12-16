@@ -1,0 +1,22 @@
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#6C4CF1"
+backgroundColor = "#F7F6FC"
+secondaryBackgroundColor = "#EFEBFF"
+textColor = "#161B3A"
+linkColor = "#5136D4"
+borderColor = "#E3E0F2"
+dataframeBorderColor = "#E3E0F2"
+baseRadius = "12px"
+codeBackgroundColor = "#F1EEFF"
+codeTextColor = "#18235C"
+redColor = "#D64550"
+orangeColor = "#D98A0B"
+yellowColor = "#D98A0B"
+greenColor = "#1F9D6B"
+blueColor = "#5136D4"
+violetColor = "#6C4CF1"
+grayColor = "#666C8F"
